@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "title": "Tierklinik Pesnica bei Maribor — Tierarzt nahe der österreichischen Grenze",
+    "description": "Suchen Sie einen Tierarzt in Maribor oder Umgebung? Wir bieten hochwertige Versorgung und Chirurgie für Katzen, Hunde und andere Haustiere — nur 15 Min. von der Grenze Spielfeld.",
+    "locale": "de"
+  },
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "team": "Team",
+    "pricing": "Preise",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "emergency": "Notdienst",
+    "tips": "Tipps",
+    "shop": "Shop",
+    "bookNow": "Termin buchen"
+  },
+  "hero": {
+    "title": "Ihre Lieblinge verdienen die beste Betreuung",
+    "subtitle": "Tierklinik Pesnica — seit 1997 eine vertrauenswürdige Klinik für Klein- und Großtiere im Raum Maribor. Nur 15 Minuten von der österreichischen Grenze.",
+    "cta": "Termin vereinbaren",
+    "emergencyCta": "Notdienst"
+  },
+  "emergency": {
+    "title": "Tierärztlicher Notdienst",
+    "subtitle": "24 Stunden am Tag, 365 Tage im Jahr",
+    "smallAnimals": "Kleintiere",
+    "largeAnimals": "Großtiere",
+    "description": "Unser diensthabender Tierarzt für Großtiere ist jederzeit unter 02 654 91 30 erreichbar. Für Kleintier-Notfälle außerhalb der Öffnungszeiten rufen Sie die Bereitschaftsnummer 031 606 627 an.",
+    "coverageTitle": "Versorgungsgebiet",
+    "coverage": "Wir bieten Außendienste im gesamten Raum Maribor — von Šentilj bis Ptuj, von Radlje bis Slovenska Bistrica.",
+    "callNow": "Jetzt anrufen"
+  },
+  "services": {
+    "title": "Unsere Leistungen",
+    "subtitle": "Umfassende tierärztliche Versorgung für alle Ihre Tiere",
+    "viewAll": "Alle Leistungen",
+    "learnMore": "Mehr erfahren",
+    "maleZivali": {
+      "title": "Kleintierklinik",
+      "short": "Hunde, Katzen und andere Haustiere",
+      "description": "Wir bieten Vorsorgeuntersuchungen, Impfungen, Parasitenkontrolle und Ernährungsberatung. Wir sorgen für die umfassende Gesundheit Ihres Lieblings.",
+      "generalCare": "Allgemeine tierärztliche Versorgung",
+      "generalCareDesc": "Wir bieten Vorsorgeuntersuchungen, Impfungen, Parasitenkontrolle und Ernährungsberatung — umfassende Pflege für die Gesundheit Ihres Tieres.",
+      "diagnostics": "Labor- und Diagnostikleistungen",
+      "diagnosticsDesc": "Mit modernsten Labordiagnostik-Werkzeugen führen wir hämatologische und biochemische Untersuchungen durch. Unser Angebot umfasst Bauch- und Herzultraschall, digitales Röntgen, Zahnröntgen, Endoskopie und Arthroskopie.",
+      "surgery": "Chirurgie",
+      "surgeryDesc": "Chirurgische Eingriffe werden unter Vollnarkose mit Inhalationsanästhesie durchgeführt — ähnlich wie in der Humanmedizin. Unsere Klinik verfügt über modern ausgestattete Operationssäle und erfahrene Tierärzte.",
+      "dental": "Zahnmedizin",
+      "dentalDesc": "Die Zahngesundheit ist entscheidend für das allgemeine Wohlbefinden Ihres Tieres. Wir bieten Zahnuntersuchungen, Zahnsteinentfernung und Zahnfleischbehandlungen an.",
+      "hospital": "Stationäre Aufnahme & Nachsorge",
+      "hospitalDesc": "Bei schweren Erkrankungen oder Verletzungen bieten wir stationäre Betreuung und Überwachung in unserem Hospital."
+    },
+    "velikeZivali": {
+      "title": "Großtierpraxis",
+      "short": "Pferde, Rinder, Schweine, Schafe und Ziegen",
+      "description": "Pferde, Rinder, Schweine, Schafe und Ziegen ermöglichen seit Jahrtausenden unser Überleben — und es ist unsere Pflicht, dies mit der bestmöglichen Versorgung zurückzugeben.",
+      "treatments": "Krankheitserkennung und Behandlung",
+      "operations": "Operationen (Kaiserschnitte, Labmagenverlagerungen, Fremdkörper, Kastrationen)",
+      "preventive": "Präventivmaßnahmen (Klauenpflege, Blut-/Milch-/Kotproben, Parasitenbekämpfung, Impfungen)",
+      "insemination": "Rinderbesamung und Reproduktionsbehandlung (inkl. Ultraschalldiagnostik)",
+      "identification": "Tierkennzeichnung (Nummerierung und Mikrochipping)",
+      "herdHealth": "Herdengesundheitsüberwachung und Ernährungsberatung",
+      "diagnostics": "Labor- und Diagnostikleistungen",
+      "diagnosticsDesc": "Mit modernsten Laborwerkzeugen führen wir hämatologische und biochemische Tests durch. Reproduktionsultraschall, Trächtigkeitsdiagnostik und Atemwegsendoskopie — auch bei Ihnen vor Ort im Stall.",
+      "surgery": "Chirurgie",
+      "surgeryDesc": "Chirurgie ist ein wesentlicher Teil unserer täglichen Arbeit. Präzision und Orientierung an modernen Trends sind der Schlüssel zu unserem Erfolg."
+    },
+    "ortopedija": {
+      "title": "Orthopädie",
+      "short": "TPLO-Operationen, Frakturen, Dysplasien",
+      "description": "Orthopädische Probleme bei Hunden und Katzen sind ein häufiges Gesundheitsproblem.",
+      "tplo": "TPLO-Methode",
+      "tploDesc": "Die TPLO-Methode gilt derzeit als die wirksamste Technik und ermöglicht eine schnelle Rehabilitation mit ausgezeichneten postoperativen Ergebnissen. Wir operieren auch alle Arten von Knochenbrüchen.",
+      "types": "Arten orthopädischer Probleme",
+      "typesDesc": "Orthopädische Probleme bei Hunden und Katzen lassen sich grob unterteilen in: erbliche Erkrankungen (z.B. Hüft- und Ellbogendysplasie), verletzungsbedingte Probleme und altersbedingte degenerative Erkrankungen.",
+      "hereditary": "Erbliche orthopädische Erkrankungen",
+      "hereditaryDesc": "Tierärzte arbeiten daran, erbliche Erkrankungen zu eliminieren — Zuchtgenehmigungen für Rassetiere erfordern Röntgenuntersuchungen.",
+      "signs": "Anzeichen orthopädischer Probleme",
+      "signsDesc": "Erste Anzeichen sind Hinken, verminderte Bewegungslust, Spielunlust und vermehrtes Ruhen. Langfristiges Hinken kann zu chronischen Gelenkveränderungen führen.",
+      "operation": "TPLO-Operation",
+      "operationDesc": "Wir behandeln orthopädische Erkrankungen auf verschiedene Weisen. Eine Operation ist in der Regel die erfolgreichste Methode. Wir versuchen jedoch zunächst weniger invasive Ansätze wie Plasmatherapie, Hyaluronsäure und Medikamente."
+    },
+    "kirurgija": {
+      "title": "Chirurgie",
+      "short": "Weichteil- und Orthopädie-Operationen",
+      "description": "Unsere Klinik verfügt über modern ausgestattete Operationssäle und erfahrene Tierchirurgen. Wir führen Routine-Eingriffe bis hin zu komplexen Weichteil- und Orthopädie-Operationen durch."
+    },
+    "kardiologija": {
+      "title": "Kardiologie",
+      "short": "Herzultraschall-Untersuchungen",
+      "description": "Frühzeitige Diagnose, rechtzeitige Therapie und regelmäßige Überwachung sind entscheidend für die erfolgreiche Bekämpfung von Herzerkrankungen bei Haustieren."
+    },
+    "onkologija": {
+      "title": "Onkologie",
+      "short": "Tumordiagnostik und -behandlung",
+      "description": "Trotz seines schlechten Rufs ist Krebs nach wie vor die am besten behandelbare chronische Krankheit.",
+      "tumor": "Tumore bei Tieren",
+      "tumorDesc": "Trotz des schlechten Rufs von Krebserkrankungen ist es wichtig zu wissen, dass Krebs die am besten behandelbare chronische Krankheit bleibt.",
+      "causes": "Krebsentstehung bei Tieren",
+      "causesDesc": "Die Tumorbildung wird durch Onkogene verursacht — veränderte Gene, die Tumorzellen erzeugen. Die Ursachen sind sehr vielfältig: Viren, Parasiten, Chemikalien, physikalische Karzinogene und viele andere Faktoren.",
+      "treatment": "Krebsbehandlung bei Tieren",
+      "treatmentDesc": "Die Behandlungsprinzipien unterscheiden sich von der Humanmedizin. Bei Kleintieren steht die Lebensqualität während und nach der Therapie immer im Vordergrund.",
+      "procedure": "Behandlungsablauf bei Hunden und Katzen",
+      "procedureDesc": "Patienten werden zunächst klinisch untersucht — grundlegende Vitalfunktionen, Lymphknoten und Schleimhäute. In unserer Kleintierklinik nutzen wir Ultraschall und Röntgen zur Diagnostik.",
+      "therapyTypes": "Therapiearten",
+      "surgicalTherapy": "Chirurgische Therapie",
+      "surgicalTherapyDesc": "Wir unterscheiden zwischen kurativer, palliativer und präventiver chirurgischer Therapie.",
+      "chemotherapy": "Chemotherapie bei Tieren",
+      "chemotherapyDesc": "Chemotherapie kann systemisch oder lokal eingesetzt werden — als Primärbehandlung oder in Kombination mit Bestrahlung oder Chirurgie.",
+      "radiation": "Tumorbestrahlung",
+      "radiationDesc": "Bestrahlung kann als Primärtherapie für strahlenempfindliche Tumore oder als Zusatztherapie eingesetzt werden."
+    },
+    "dermatologija": {
+      "title": "Dermatologie",
+      "short": "Hautkrankheiten und Allergien",
+      "description": "Wir behandeln alle Arten von dermatologischen Hauterkrankungen Ihrer Lieblinge — verursacht durch Bisse, Verbrennungen, Tumore, Infektionen oder Parasiten."
+    },
+    "stomatologija": {
+      "title": "Zahnmedizin",
+      "short": "Zahnerkrankungen und Mundhygiene",
+      "description": "Bei Schmerzen, Appetitlosigkeit, Zahnfleischbluten oder Zahnverlust ist ein Tierarztbesuch unerlässlich.",
+      "hygiene": "Bedeutung der Mundhygiene",
+      "hygieneDesc": "Mundhygiene ist die wichtigste Prävention, um viele spätere Komplikationen zu vermeiden. Geeignete Ernährung, passendes Spielzeug und tägliches Zähneputzen helfen, Zahnbelag vorzubeugen.",
+      "when": "Wann zum Tierarzt?",
+      "whenDesc": "Wenn Schmerzen, Appetitlosigkeit, Zahnfleischbluten oder Zahnverlust auftreten, ist es höchste Zeit für einen Tierarztbesuch.",
+      "equipment": "Unsere Geräte",
+      "equipmentList": [
+        "Röntgengerät zur Visualisierung von Zahnerkrankungen",
+        "Blutanalysegerät für hämatologische und biochemische Untersuchungen",
+        "Hochfrequenz-Ultraschallgerät zur Zahnsteinentfernung",
+        "Wassergekühlter Turbinenbohrer",
+        "UV-Lampe zur Polymerisation von Dental-Kompositmaterialien"
+      ],
+      "procedures": "Häufigste Eingriffe",
+      "proceduresList": [
+        "Diagnose von Zahnerkrankungen",
+        "Zahnsteinentfernung",
+        "Politur",
+        "Zahnextraktion und Füllung",
+        "Kieferbruch-Reparatur"
+      ]
+    },
+    "ddd": {
+      "title": "Schädlingsbekämpfung",
+      "short": "Deratisierung, Desinfektion, Desinsektisierung",
+      "description": "Deratisierung, Desinsektisierung und Desinfektion dienen dem Schutz der menschlichen Gesundheit und der Bewahrung der Natur für künftige Generationen.",
+      "intro": "Ein Teil unserer Tätigkeit ist eng mit der Gewährleistung einer gesunden und sicheren Umgebung für Menschen und Tiere verbunden. Wir besitzen die Verifizierung des Gesundheitsministeriums (MZ) und des Ministeriums für Landwirtschaft (MKGP).",
+      "deratizacija": "Deratisierung",
+      "deratizacijaDesc": "Deratisierung ist das Verfahren zur Beseitigung und Prävention von Ratten, Mäusen und anderen Nagetieren in Räumlichkeiten.",
+      "dezinsekcija": "Desinsektisierung",
+      "dezinsekcijaDesc": "Desinsektisierung ist das Verfahren zur Beseitigung und Kontrolle schädlicher Insekten in einem bestimmten Raum.",
+      "dezinfekcija": "Desinfektion",
+      "dezinfekcijaDesc": "Desinfektion ist ein Verfahren zur Reduzierung oder Beseitigung von Mikroorganismen wie Bakterien, Viren, Pilzen und Hefen von Oberflächen, Gegenständen oder Räumen."
+    }
+  },
+  "whyUs": {
+    "title": "Warum uns wählen?",
+    "since1997": "Seit 1997 tätig",
+    "since1997Desc": "Über 27 Jahre Erfahrung in der Veterinärmedizin",
+    "emergency247": "24/7 Notdienst",
+    "emergency247Desc": "Jeden Tag im Jahr, für Klein- und Großtiere",
+    "coverage": "Weites Versorgungsgebiet",
+    "coverageDesc": "Von Šentilj bis Ptuj, von Radlje bis Slovenska Bistrica",
+    "team": "Erfahrenes Team",
+    "teamDesc": "Spezialisten mit reicher Erfahrung und Zertifizierungen",
+    "equipment": "Moderne Ausstattung",
+    "equipmentDesc": "Modernste Operationssäle und Diagnostikgeräte",
+    "allAnimals": "Alle Tierarten",
+    "allAnimalsDesc": "Pelzige, haarlose, schuppige und gefiederte Freunde"
+  },
+  "team": {
+    "title": "Unser Team",
+    "subtitle": "Lernen Sie unsere Spezialisten kennen",
+    "gasper": {
+      "bio": "Abschluss an der Veterinärfakultät in Ljubljana. Seit 2006 bei MZ Vet beschäftigt. Spezialisiert auf Onkologie, Orthopädie und Chirurgie. Klinikinhaber seit 2022.",
+      "specializations": "Onkologie, Orthopädie, Chirurgie"
+    },
+    "carolin": {
+      "bio": "Abschluss an der Veterinärmedizinischen Universität Wien. Seit 2012 bei MZ Vet beschäftigt. Spezialisiert auf Innere Medizin.",
+      "specializations": "Innere Medizin"
+    },
+    "tomaz": {
+      "bio": "Abschluss an der Veterinärfakultät in Ljubljana. Seit 2022 bei MZ Vet beschäftigt.",
+      "specializations": "Allgemeine Veterinärmedizin"
+    },
+    "ana": {
+      "bio": "Abschluss an der Fakultät für Landwirtschaft und Biosystemtechnik. Seit 2021 bei MZ Vet beschäftigt.",
+      "specializations": "Biosystemtechnik"
+    }
+  },
+  "about": {
+    "title": "Über uns",
+    "history": "Die Tierarztpraxis Pesnica wurde 1997 von Zvonko Trojner und Marijan Lušicky als erste private Tierarztpraxis für Groß- und Kleintiere mit Konzession im Großraum Maribor gegründet. Die Praxis wuchs schnell, und 2006 erfüllten wir die Anforderungen der Slowenischen Tierärztekammer für den vollen Klinikstatus. Wir folgen den Entwicklungstrends der Veterinärmedizin und streben stets nach dem höchsten professionellen Niveau. 2018 wechselte die Leitung, und seitdem wird die Klinik von Gašper Trojner geführt, der 2022 auch Eigentümer wurde."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "So erreichen Sie uns",
+    "address": "Adresse",
+    "phone": "Telefon",
+    "hours": "Öffnungszeiten",
+    "weekdays": "Montag–Freitag",
+    "saturday": "Samstag",
+    "sunday": "Sonntag & Feiertage",
+    "closed": "Geschlossen (Notdienst)",
+    "location": "Die Tierklinik Pesnica befindet sich am Anfang von Pesnica pri Mariboru, 10 km vom Zentrum Maribors entfernt und weniger als 2 km von der Autobahnausfahrt Maribor Nord. Nur 15 Minuten vom Grenzübergang Spielfeld/Šentilj.",
+    "getDirections": "Wegbeschreibung",
+    "sendMessage": "Nachricht senden",
+    "name": "Vollständiger Name",
+    "email": "E-Mail",
+    "messageLabel": "Nachricht",
+    "send": "Senden"
+  },
+  "pricing": {
+    "title": "Preise",
+    "subtitle": "Richtpreise für tierärztliche Leistungen",
+    "disclaimer": "Die Preise sind Richtwerte und können je nach individuellen Bedürfnissen variieren. Kontaktieren Sie uns für genauere Preisinformationen.",
+    "callForPrice": "Rufen Sie für Informationen an",
+    "comparison": {
+      "title": "Preisvergleich: Österreich vs. unsere Klinik",
+      "subtitle": "Sparen Sie 30–60% bei gleicher Qualität — nur 15 Minuten von der Grenze",
+      "service": "Leistung",
+      "austria": "Steiermark (AT)",
+      "ourClinic": "Unsere Klinik",
+      "savings": "Ersparnis",
+      "consultation": "Erstuntersuchung",
+      "vaccination": "Jahresimpfung",
+      "neuteringMale": "Kastration Rüde",
+      "spayingFemale": "Sterilisation Hündin",
+      "xray": "Röntgen",
+      "bloodPanel": "Blutbild",
+      "dentalCleaning": "Zahnreinigung",
+      "emergencyConsult": "Notfall-Konsultation",
+      "hipSurgery": "Hüft-OP",
+      "disclaimer": "Alle Preise in Euro. Richtpreise, die je nach individuellem Fall variieren können."
+    },
+    "crossBorderPackage": {
+      "title": "Grenzpaket — Wellness-Paket für Ihr Haustier",
+      "subtitle": "Speziell für österreichische Tierbesitzer",
+      "includes": "Das Paket beinhaltet:",
+      "items": [
+        "Jahresuntersuchung",
+        "Impfung",
+        "Parasitenkontrolle",
+        "Mikrochip-Überprüfung",
+        "Tierpass-Aktualisierung (EU-weit gültig)",
+        "Befundbericht auf Deutsch"
+      ],
+      "price": "Ab €65–€85",
+      "vs": "Vergleichspreis in Österreich: €120–€180+",
+      "cta": "Termin vereinbaren"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tipps und Neuigkeiten aus der Welt der Veterinärmedizin",
+    "readMore": "Weiterlesen",
+    "comingSoon": "Neue Artikel demnächst verfügbar."
+  },
+  "testimonials": {
+    "title": "Was unsere Kunden sagen",
+    "subtitle": "Meinungen zufriedener Tierbesitzer"
+  },
+  "newsletter": {
+    "title": "Bleiben Sie in Kontakt",
+    "subtitle": "Abonnieren Sie unseren Newsletter und erhalten Sie Gesundheitstipps für Ihre Tiere.",
+    "placeholder": "Ihre E-Mail-Adresse",
+    "subscribe": "Abonnieren"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "privacy": "Datenschutzerklärung",
+    "ourServices": "Unsere Leistungen",
+    "quickLinks": "Schnellzugriff",
+    "contactInfo": "Kontaktdaten",
+    "tagline": "Wir kümmern uns um alle Probleme Ihrer pelzigen, haarlosen, schuppigen und gefiederten Freunde."
+  },
+  "crossBorder": {
+    "title": "Tierarzt nahe der österreichischen Grenze — Qualität zu fairen Preisen",
+    "subtitle": "Nur 15 Minuten vom Grenzübergang Šentilj/Spielfeld. Spezialisierte Klinikleistungen zu Preisen deutlich unter dem österreichischen Durchschnitt."
+  },
+  "tips": {
+    "title": "Tipps zur Tierpflege",
+    "subtitle": "Fachkundige Ratschläge unserer Tierärzte für die Gesundheit und das Wohlbefinden Ihrer Haustiere.",
+    "vaccination": {
+      "title": "Impfung — wann und warum?",
+      "body": "Impfung ist die wichtigste Vorbeugung gegen Infektionskrankheiten. Hunde und Katzen brauchen eine Grundimmunisierung im ersten Lebensjahr, danach jährliche Auffrischungsimpfungen. Beraten Sie sich mit uns über den optimalen Impfplan für Ihr Tier."
+    },
+    "nutrition": {
+      "title": "Richtige Ernährung",
+      "body": "Qualitätsernährung ist die Grundlage der Gesundheit. Hunde- und Katzenfutter unterscheidet sich nach Alter, Rasse, Größe und Gesundheitszustand. Vermeiden Sie Tischreste und sorgen Sie immer für frisches Wasser."
+    },
+    "parasites": {
+      "title": "Parasitenschutz",
+      "body": "Zecken, Flöhe und Darmparasiten können ernste Krankheiten verursachen. Regelmäßiger Schutz mit Antiparasitika ist essenziell — besonders in den wärmeren Monaten. Wir empfehlen ganzjährigen Schutz für Hunde im Freien."
+    },
+    "dental": {
+      "title": "Zahnhygiene",
+      "body": "Zahnerkrankungen sind eines der häufigsten Probleme bei Haustieren. Tägliches Zähneputzen, geeignete Kauartikel und regelmäßige Tierarztkontrollen helfen, Zahnstein, Zahnfleischentzündung und Zahnverlust vorzubeugen."
+    },
+    "emergency": {
+      "title": "Wann sofort zum Tierarzt?",
+      "body": "Plötzliche Apathie, Atemnot, Blutungen, Erbrechen oder Durchfall über 24 Stunden, Krämpfe oder Gehunfähigkeit — all das erfordert einen sofortigen Tierarztbesuch. Im Zweifel rufen Sie unseren Notdienst an."
+    },
+    "neutering": {
+      "title": "Kastration & Sterilisation",
+      "body": "Kastration reduziert das Risiko bestimmter Krebsarten, Verhaltensprobleme und unerwünschter Würfe. Der optimale Zeitpunkt hängt von Rasse und Größe ab. Wir beraten Sie gerne über Vorteile und Ablauf."
+    },
+    "cta": {
+      "title": "Haben Sie eine Frage zur Gesundheit Ihres Tieres?",
+      "body": "Unsere Tierärzte stehen Ihnen jederzeit für Beratung und fachkundige Hilfe zur Verfügung.",
+      "book": "Beratungstermin buchen",
+      "emergency": "Notdienst"
+    }
+  },
+  "shop": {
+    "title": "Tierarzt-Shop",
+    "subtitle": "Ausgewählte Nahrung, Ergänzungsmittel und Zubehör für die Gesundheit Ihrer Tiere — empfohlen von unseren Tierärzten.",
+    "perks": {
+      "quality": {
+        "title": "Tierärztliche Qualität",
+        "desc": "Nur geprüfte Produkte"
+      },
+      "delivery": {
+        "title": "Schnelle Lieferung",
+        "desc": "Abholung in der Klinik oder Versand"
+      },
+      "advice": {
+        "title": "Fachberatung",
+        "desc": "Hilfe bei der Auswahl"
+      }
+    },
+    "categories": {
+      "title": "Kategorien",
+      "food": "Futter",
+      "supplements": "Ergänzungsmittel",
+      "hygiene": "Hygiene",
+      "accessories": "Zubehör",
+      "antiparasitics": "Antiparasitika",
+      "dental": "Zahnpflege"
+    },
+    "featured": {
+      "title": "Empfohlene Produkte",
+      "badge": "Tierarzt-Empfehlung",
+      "sale": "Aktion",
+      "addToCart": "In den Warenkorb",
+      "royalCanin": {
+        "brand": "Royal Canin",
+        "name": "Veterinary Diet — Gastrointestinal 2kg"
+      },
+      "nexgard": {
+        "brand": "NexGard Spectra",
+        "name": "Parasitenschutz — 3 Tabletten"
+      },
+      "dentalKit": {
+        "brand": "Virbac",
+        "name": "Zahnhygiene-Set"
+      },
+      "jointSupport": {
+        "brand": "Cosequin",
+        "name": "Gelenkunterstützung — 60 Tabletten"
+      }
+    },
+    "cta": {
+      "title": "Hilfe bei der Auswahl?",
+      "body": "Unsere Tierärzte helfen Ihnen gerne bei der Wahl des richtigen Produkts für Ihr Haustier.",
+      "contact": "Kontaktieren Sie uns"
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "title": "Veterinary Clinic Pesnica near Maribor",
+    "description": "Looking for a vet in Maribor or surrounding area? We provide quality care and surgery for cats, dogs, and other pets — always available for you.",
+    "locale": "en"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "team": "Team",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "contact": "Contact",
+    "emergency": "Emergency Vet",
+    "tips": "Pet Tips",
+    "shop": "Shop",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Your pets deserve the very best care",
+    "subtitle": "Veterinary Clinic Pesnica — a trusted clinic for small and large animals in the wider Maribor area since 1997.",
+    "cta": "Book an Appointment",
+    "emergencyCta": "Emergency Vet"
+  },
+  "emergency": {
+    "title": "Emergency Vet",
+    "subtitle": "24 hours a day, every day of the year",
+    "smallAnimals": "Small animals",
+    "largeAnimals": "Large animals",
+    "description": "Our on-call vet for large animals is always reachable at 02 654 91 30 to help in emergencies. For small animal emergencies outside working hours, call the on-duty number 031 606 627.",
+    "coverageTitle": "Coverage area",
+    "coverage": "We provide field services across the wider Maribor region — from Šentilj to Ptuj, from Radlje to Slovenska Bistrica.",
+    "callNow": "Call now"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive veterinary care for all your animals",
+    "viewAll": "All services",
+    "learnMore": "Learn more",
+    "maleZivali": {
+      "title": "Small Animal Clinic",
+      "short": "Dogs, cats, and other household pets",
+      "description": "We offer preventive examinations, vaccinations, internal and external parasite control, nutritional advice. We provide comprehensive healthcare for your pet.",
+      "generalCare": "General veterinary care",
+      "generalCareDesc": "We offer preventive examinations, vaccinations, parasite control, nutritional counselling — comprehensive care for your pet's overall health.",
+      "diagnostics": "Laboratory & diagnostic services",
+      "diagnosticsDesc": "Using advanced laboratory diagnostic tools, we perform hematological and biochemical tests for accurate health assessments. Our services include abdominal and cardiac ultrasound, digital X-rays, dental radiographs, endoscopy, and arthroscopy.",
+      "surgery": "Surgery",
+      "surgeryDesc": "Surgical procedures are performed under general inhalation anaesthesia, similar to human medicine. Our clinic features modern operating theatres and experienced veterinary surgeons — from routine spays and neuters to complex soft tissue and orthopaedic operations.",
+      "dental": "Dental care",
+      "dentalDesc": "Oral health is crucial for your pet's overall well-being. We offer dental examinations, tartar removal, gum disease treatment, and other dental services.",
+      "hospital": "Hospitalisation & aftercare",
+      "hospitalDesc": "For serious illnesses or injuries, we provide care and monitoring in our hospital. We also offer rehabilitation for animals requiring special attention."
+    },
+    "velikeZivali": {
+      "title": "Large Animal Clinic",
+      "short": "Horses, cattle, pigs, sheep, and goats",
+      "description": "Horses, cattle, pigs, sheep, and goats have enabled our survival for millennia — and our duty is to return that with the best possible care.",
+      "treatments": "Disease diagnosis and treatment",
+      "operations": "Operations (C-sections, abomasal dislocations, foreign bodies, castrations)",
+      "preventive": "Preventive procedures (hoof trimming, blood/milk/faecal sampling, parasite control, vaccinations)",
+      "insemination": "Cattle insemination and reproductive treatment (including ultrasound diagnostics)",
+      "identification": "Animal identification (numbering and microchipping)",
+      "herdHealth": "Herd health monitoring and nutritional counselling",
+      "diagnostics": "Laboratory & diagnostic services",
+      "diagnosticsDesc": "Using advanced laboratory tools, we perform hematological and biochemical tests. Reproductive organ ultrasound, pregnancy diagnostics, and respiratory endoscopy — all available on-site at your farm.",
+      "surgery": "Surgery",
+      "surgeryDesc": "Surgery is a core part of our daily work. Precision and following modern trends are key to our success."
+    },
+    "ortopedija": {
+      "title": "Orthopaedics",
+      "short": "TPLO surgery, fractures, dysplasia",
+      "description": "Orthopaedic problems in dogs and cats are a common health issue.",
+      "tplo": "TPLO Method",
+      "tploDesc": "The TPLO method is currently recognised as the most effective technique, enabling rapid rehabilitation and excellent post-operative results. We also operate on all types of bone fractures, most commonly caused by traffic accidents and falls.",
+      "types": "Types of orthopaedic problems",
+      "typesDesc": "Orthopaedic issues in dogs and cats can be broadly divided into hereditary conditions (e.g., hip and elbow dysplasia), injury-related problems, and age-related degenerative conditions.",
+      "hereditary": "Hereditary orthopaedic conditions",
+      "hereditaryDesc": "Veterinarians work to eliminate hereditary conditions — breeding permits for pedigree animals require radiographic screening.",
+      "signs": "Signs of orthopaedic problems",
+      "signsDesc": "The first signs include limping, reduced desire to move, reluctance to play, and increased resting. Prolonged limping can lead to chronic joint changes that complicate treatment.",
+      "operation": "TPLO operation",
+      "operationDesc": "We treat orthopaedic conditions in multiple ways. Surgery is typically the most successful method. However, we first exhaust less invasive approaches such as plasma therapy, hyaluronic acid, and medication."
+    },
+    "kirurgija": {
+      "title": "Surgery",
+      "short": "Soft tissue and orthopaedic operations",
+      "description": "Our clinic features modern operating theatres and experienced veterinary surgeons. We perform everything from routine spays and neuters to complex soft tissue and orthopaedic operations."
+    },
+    "kardiologija": {
+      "title": "Cardiology",
+      "short": "Cardiac ultrasound examinations",
+      "description": "Early diagnosis, timely therapy, and regular monitoring are essential for successfully combating heart disease in pets."
+    },
+    "onkologija": {
+      "title": "Oncology",
+      "short": "Tumour diagnosis and treatment",
+      "description": "Despite its poor reputation, cancer remains the most treatable chronic disease.",
+      "tumor": "Tumours in animals",
+      "tumorDesc": "Despite the poor reputation of cancerous diseases, it's important to know that cancer is still the most treatable chronic disease.",
+      "causes": "How cancer develops in animals",
+      "causesDesc": "Tumour formation is caused by oncogenes — altered genes that create tumour cells triggering tumour growth. The causes are highly varied: viruses, parasites, chemicals, physical carcinogens, and many other factors.",
+      "treatment": "Cancer treatment in animals",
+      "treatmentDesc": "Treatment principles differ slightly from human medicine. In small animals, quality of life during and after therapy is always the primary concern.",
+      "procedure": "Treatment process for dogs and cats",
+      "procedureDesc": "Patients are first clinically examined — basic vital signs, lymph nodes, and mucous membranes. In our small animal clinic, we use ultrasound and X-rays for diagnostics.",
+      "therapyTypes": "Types of therapy",
+      "surgicalTherapy": "Surgical therapy",
+      "surgicalTherapyDesc": "We distinguish between curative, palliative, and preventive surgical therapy.",
+      "chemotherapy": "Chemotherapy in animals",
+      "chemotherapyDesc": "Chemotherapy can be used systemically or locally — as primary treatment or in combination with radiation or surgery.",
+      "radiation": "Tumour radiation",
+      "radiationDesc": "Radiation can be used as primary therapy for radiation-sensitive tumours or as adjunct therapy."
+    },
+    "dermatologija": {
+      "title": "Dermatology",
+      "short": "Skin diseases and allergies",
+      "description": "We treat all types of dermatological skin conditions in your pets caused by bites, burns, tumours, infections, or parasites."
+    },
+    "stomatologija": {
+      "title": "Dentistry",
+      "short": "Dental diseases and oral hygiene",
+      "description": "For pain, appetite loss, bleeding gums, or tooth loss, a vet visit is essential.",
+      "hygiene": "Importance of oral hygiene",
+      "hygieneDesc": "Oral hygiene is the most important prevention that can avoid many later complications. Appropriate diet, suitable toys, and daily brushing are ways owners can prevent or slow the formation of dental plaque.",
+      "when": "When to visit the vet?",
+      "whenDesc": "When pain, appetite loss, bleeding gums, or tooth loss appear, it's high time to visit the vet.",
+      "equipment": "Our equipment",
+      "equipmentList": [
+        "X-ray machine for dental disease visualisation",
+        "Blood analyser for haematological and biochemical tests",
+        "High-frequency ultrasonic tartar removal device",
+        "Water-cooled turbine drill",
+        "UV lamp for dental composite polymerisation"
+      ],
+      "procedures": "Most common procedures",
+      "proceduresList": [
+        "Dental disease diagnosis",
+        "Tartar removal",
+        "Polishing",
+        "Tooth extraction and filling",
+        "Jaw fracture repair"
+      ]
+    },
+    "ddd": {
+      "title": "Pest Control Services",
+      "short": "Deratisation, disinfection, disinsection",
+      "description": "Deratisation, disinsection, and disinfection services are aimed at protecting human health while preserving nature for future generations.",
+      "intro": "Part of our work is closely linked to ensuring a healthy and safe environment for people and animals. We hold verification from the Ministry of Health (MZ) and the Ministry of Agriculture, Forestry and Food (MKGP) for rodent control, pest elimination, and disinfection of premises and vehicles.",
+      "deratizacija": "Deratisation",
+      "deratizacijaDesc": "Deratisation is the process of eliminating and preventing the presence of rats, mice, and other rodents in premises.",
+      "dezinsekcija": "Disinsection",
+      "dezinsekcijaDesc": "Disinsection is the process of eliminating and controlling harmful insects in a given space.",
+      "dezinfekcija": "Disinfection",
+      "dezinfekcijaDesc": "Disinfection is a procedure for reducing or removing microorganisms such as bacteria, viruses, fungi, and yeasts from surfaces, objects, or spaces."
+    }
+  },
+  "whyUs": {
+    "title": "Why choose us?",
+    "since1997": "Operating since 1997",
+    "since1997Desc": "Over 27 years of experience in veterinary medicine",
+    "emergency247": "24/7 emergency service",
+    "emergency247Desc": "Every day of the year, for small and large animals",
+    "coverage": "Wide coverage",
+    "coverageDesc": "From Šentilj to Ptuj, from Radlje to Slovenska Bistrica",
+    "team": "Expert team",
+    "teamDesc": "Specialists with rich experience and certifications",
+    "equipment": "Modern equipment",
+    "equipmentDesc": "State-of-the-art operating theatres and diagnostics",
+    "allAnimals": "All animal types",
+    "allAnimalsDesc": "Furry, hairless, scaly, and feathered friends"
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Meet our specialists",
+    "gasper": {
+      "bio": "Graduated from the Veterinary Faculty in Ljubljana. Employed at MZ Vet since 2006. Specialised in oncology, orthopaedics, and surgery. Clinic owner since 2022.",
+      "specializations": "Oncology, orthopaedics, surgery"
+    },
+    "carolin": {
+      "bio": "Graduated from the Veterinary Faculty in Vienna. Employed at MZ Vet since 2012. Specialised in internal medicine.",
+      "specializations": "Internal medicine"
+    },
+    "tomaz": {
+      "bio": "Graduated from the Veterinary Faculty in Ljubljana. Employed at MZ Vet since 2022.",
+      "specializations": "General veterinary medicine"
+    },
+    "ana": {
+      "bio": "Graduated from the Faculty of Agriculture and Biosystems Engineering. Employed at MZ Vet since 2021.",
+      "specializations": "Biosystems engineering"
+    }
+  },
+  "about": {
+    "title": "About us",
+    "history": "Veterinary Clinic Pesnica was established in 1997 by Zvonko Trojner and Marijan Lušicky as the first private veterinary practice for both large and small animals with a concession in the wider Maribor area. The practice grew rapidly, and in 2006 we met the requirements of the Veterinary Chamber of Slovenia to receive full clinic status. We follow trends in veterinary medicine development, continuously improve, and strive to offer services at the highest professional level. In 2018, leadership changed, and since then the clinic has been led by Gašper Trojner, who became its owner in 2022."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "How to reach us",
+    "address": "Address",
+    "phone": "Phone",
+    "hours": "Working hours",
+    "weekdays": "Monday–Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday & Holidays",
+    "closed": "Closed (emergency service)",
+    "location": "Veterinary Clinic Pesnica is located at the beginning of Pesnica pri Mariboru, 10 km from the centre of Maribor, and less than 2 km from the Maribor North motorway exit.",
+    "getDirections": "Get directions",
+    "sendMessage": "Send a message",
+    "name": "Full name",
+    "email": "Email",
+    "messageLabel": "Message",
+    "send": "Send"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Indicative prices for veterinary services",
+    "disclaimer": "Prices are indicative and may vary based on individual needs and requirements. Contact us for more accurate pricing information.",
+    "callForPrice": "Call for information",
+    "comparison": {
+      "service": "Service",
+      "ourClinic": "Our clinic",
+      "austria": "Styria (AT)",
+      "savings": "Savings",
+      "consultation": "Initial consultation",
+      "vaccination": "Annual vaccination",
+      "neuteringMale": "Neutering (male dog)",
+      "spayingFemale": "Spaying (female dog)",
+      "xray": "X-ray",
+      "bloodPanel": "Blood panel",
+      "dentalCleaning": "Dental cleaning",
+      "emergencyConsult": "Emergency consultation",
+      "hipSurgery": "Hip surgery"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tips and news from the world of veterinary medicine",
+    "readMore": "Read more",
+    "comingSoon": "New articles coming soon."
+  },
+  "testimonials": {
+    "title": "What our clients say",
+    "subtitle": "Opinions of satisfied pet owners"
+  },
+  "newsletter": {
+    "title": "Stay in touch",
+    "subtitle": "Subscribe to our newsletter and receive pet health tips.",
+    "placeholder": "Enter your email",
+    "subscribe": "Subscribe"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "ourServices": "Our Services",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "tagline": "We take care of all the troubles of your furry, hairless, scaly, and feathered friends."
+  },
+  "crossBorder": {
+    "title": "Quality veterinary care near the Austrian border",
+    "subtitle": "Just 15 minutes from the Šentilj/Spielfeld border crossing"
+  },
+  "tips": {
+    "title": "Pet Care Tips",
+    "subtitle": "Expert advice from our veterinarians for the health and well-being of your beloved pets.",
+    "vaccination": {
+      "title": "Vaccination — when and why?",
+      "body": "Vaccination is the most important preventive measure against infectious diseases. Dogs and cats need basic vaccination in their first year, followed by annual boosters. Consult with us about the optimal vaccination programme for your pet."
+    },
+    "nutrition": {
+      "title": "Proper Nutrition",
+      "body": "Quality nutrition is the foundation of health. Dog and cat food differs based on age, breed, size, and health condition. Avoid table scraps and always provide fresh water."
+    },
+    "parasites": {
+      "title": "Parasite Protection",
+      "body": "Ticks, fleas, and intestinal parasites can cause serious diseases. Regular protection with antiparasitics is essential — especially during warmer months. We recommend year-round protection for outdoor dogs."
+    },
+    "dental": {
+      "title": "Dental Hygiene",
+      "body": "Dental disease is one of the most common problems in pets. Daily brushing, appropriate chew toys, and regular veterinary check-ups help prevent tartar, gum inflammation, and tooth loss."
+    },
+    "emergency": {
+      "title": "When to see a vet immediately?",
+      "body": "Sudden lethargy, difficulty breathing, bleeding, vomiting or diarrhoea lasting more than 24 hours, seizures, or inability to walk — all require an immediate vet visit. When in doubt, call our emergency service."
+    },
+    "neutering": {
+      "title": "Neutering & Spaying",
+      "body": "Neutering reduces the risk of certain cancers, behavioural issues, and unwanted litters. The optimal time for the procedure depends on breed and size. We're happy to advise you on the benefits and process."
+    },
+    "cta": {
+      "title": "Have a question about your pet's health?",
+      "body": "Our veterinarians are always available for consultation and professional help.",
+      "book": "Book a consultation",
+      "emergency": "Emergency Vet"
+    }
+  },
+  "shop": {
+    "title": "Veterinary Shop",
+    "subtitle": "Selected food, supplements, and accessories for your pets' health — recommended by our veterinarians.",
+    "perks": {
+      "quality": {
+        "title": "Vet-Approved Quality",
+        "desc": "Only verified products"
+      },
+      "delivery": {
+        "title": "Fast Delivery",
+        "desc": "Clinic pickup or postal delivery"
+      },
+      "advice": {
+        "title": "Expert Advice",
+        "desc": "Help choosing the right product"
+      }
+    },
+    "categories": {
+      "title": "Categories",
+      "food": "Food",
+      "supplements": "Supplements",
+      "hygiene": "Hygiene",
+      "accessories": "Accessories",
+      "antiparasitics": "Antiparasitics",
+      "dental": "Dental Care"
+    },
+    "featured": {
+      "title": "Recommended Products",
+      "badge": "Vet's Choice",
+      "sale": "Sale",
+      "addToCart": "Add to Cart",
+      "royalCanin": {
+        "brand": "Royal Canin",
+        "name": "Veterinary Diet — Gastrointestinal 2kg"
+      },
+      "nexgard": {
+        "brand": "NexGard Spectra",
+        "name": "Parasite Protection — 3 Tablets"
+      },
+      "dentalKit": {
+        "brand": "Virbac",
+        "name": "Dental Hygiene Kit"
+      },
+      "jointSupport": {
+        "brand": "Cosequin",
+        "name": "Joint Support — 60 Tablets"
+      }
+    },
+    "cta": {
+      "title": "Need help choosing?",
+      "body": "Our veterinarians will gladly help you pick the right product for your pet.",
+      "contact": "Contact Us"
+    }
+  }
+}

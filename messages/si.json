@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "title": "Veterinarska klinika Pesnica pri Mariboru",
+    "description": "Iščete veterinarja v Mariboru ali okolici? Za kakovostno oskrbo in kirurgijo za mačke, pse in druge ljubljenčke, smo vam vedno na voljo.",
+    "locale": "sl-SI"
+  },
+  "nav": {
+    "home": "Domov",
+    "services": "Storitve",
+    "team": "Ekipa",
+    "pricing": "Cenik",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "emergency": "Dežurni veterinar",
+    "tips": "Nasveti",
+    "shop": "Trgovina",
+    "bookNow": "Naroči se"
+  },
+  "hero": {
+    "title": "Vaši ljubljenčki si zaslužijo najboljšo skrb",
+    "subtitle": "Veterinarska klinika Pesnica — od leta 1997 zaupanja vredna klinika za male in velike živali v širšem mariborskem območju.",
+    "cta": "Naroči se zdaj",
+    "emergencyCta": "Dežurni veterinar"
+  },
+  "emergency": {
+    "title": "Dežurni veterinar",
+    "subtitle": "24 ur na dan, vse dni v letu",
+    "smallAnimals": "Male živali",
+    "largeAnimals": "Velike živali",
+    "description": "Naš dežurni veterinar za velike živali je vedno dosegljiv na telefon 02 654 91 30, da vam lahko pomaga v nujnih primerih. Dežurno veterinarsko službo za male živali opravljamo v sodelovanju z drugimi ambulantami, zato izven delovnega časa pokličite na dežurno številko 031 606 627.",
+    "coverageTitle": "Pokritost območja",
+    "coverage": "Storitve izven ambulante opravljamo na širšem področju Maribora — od Šentilja, do Ptuja, do Radelj in Slovenske Bistrice.",
+    "callNow": "Pokličite zdaj"
+  },
+  "services": {
+    "title": "Naše storitve",
+    "subtitle": "Celovita veterinarska oskrba za vse vaše živali",
+    "viewAll": "Vse storitve",
+    "learnMore": "Več o storitvi",
+    "maleZivali": {
+      "title": "Klinika za male živali",
+      "short": "Psi, mačke in drugi hišni ljubljenčki",
+      "description": "Nudimo vam preventivne preglede, cepljenja, zatiranje notranjih in zunanjih zajedalcev, nasvete glede prehrane. Poskrbimo za celovito zdravje vašega ljubljenčka.",
+      "generalCare": "Splošna veterinarska oskrba",
+      "generalCareDesc": "Nudimo vam preventivne preglede, cepljenja, zatiranje notranjih in zunanjih zajedalcev, nasvete glede prehrane... Skratka poskrbimo za celovito zdravje vašega ljubljenčka.",
+      "diagnostics": "Laboratorijske in diagnostične storitve",
+      "diagnosticsDesc": "S pomočjo naprednih laboratorijskih diagnostičnih orodij izvajamo hematološke in biokemične preiskave, ki nam omogočajo natančne ocene zdravstvenega stanja vaše živali in posledično pravočasno odkrivanje bolezni ter izbiro ustrezne terapije. Ultrazvočna diagnostika trebušne votline in srca, digitalne rentgenske preiskave telesa in okončin, digitalne rentgenske preiskave zobovja, endoskopske preiskave prebavil, dihal in artroskopske preiskave so del široke palete naših storitev pri psih in mačkah.",
+      "surgery": "Kirurgija",
+      "surgeryDesc": "Operacije pri živalih so sestavni del našega vsakdana. Kirurške posege izvajamo v splošni anesteziji s hlapnimi plini, podobno kot pri ljudeh. Natančnost in sledenje sodobnim trendom sta ključni za uspešnost pri našem delu. Naša klinika ima sodobno opremljene operacijske dvorane in veterinarje z bogatimi izkušnjami na področju kirurgije in kirurških posegov.",
+      "dental": "Zobozdravstvena oskrba",
+      "dentalDesc": "Zdravje zob je zelo pomembno za splošno dobro počutje vaše živali. Nudimo zobne preglede, čiščenje zobnega kamna, zdravljenje bolezni dlesni in druge zobozdravstvene storitve.",
+      "hospital": "Hospitalizacija in nega",
+      "hospitalDesc": "V primeru resnejših bolezni ali poškodb zagotavljamo oskrbo in nadzor v našem hospitalu. Poleg tega nudimo tudi nego in rehabilitacijo za živali, ki potrebujejo posebno skrb."
+    },
+    "velikeZivali": {
+      "title": "Ambulanta za velike živali",
+      "short": "Konji, krave, prašiči, ovce in koze",
+      "description": "Konji, krave, prašiči, ovce in koze nam skozi tisočletja omogočajo preživetje in naša naloga je, da jim to vrnemo z najboljšo nego.",
+      "treatments": "Odkrivanje in zdravljenje bolezni",
+      "operations": "Operacije (carski rezi, dislokacije siriščnika, tujki, kastracije)",
+      "preventive": "Preventivni posegi (korekcija parkljev, odvzemi krvi, mleka in blata za laboratorijske preiskave, zatiranje parazitov, preventivna cepljenja)",
+      "insemination": "Osemenjevanje krav in zdravljenje reprodukcijskih težav (tudi s pomočjo ultrazvočne diagnostike)",
+      "identification": "Označevanje (številčenje in mikročipiranje)",
+      "herdHealth": "Spremljanje zdravstvenega stanja črede in prehransko svetovanje",
+      "diagnostics": "Laboratorijske in diagnostične storitve",
+      "diagnosticsDesc": "S pomočjo naprednih laboratorijskih diagnostičnih orodij izvajamo hematološke in biokemične preiskave. Ultrazvočna diagnostika reprodukcijskih organov in diagnostika brejosti, endoskopske preiskave dihal izvajamo tudi pri vas doma, v vašem hlevu.",
+      "surgery": "Kirurgija",
+      "surgeryDesc": "Operacije pri živalih so sestavni del našega vsakdana. Natančnost in sledenje sodobnim trendom sta ključni za uspešnost pri našem delu."
+    },
+    "ortopedija": {
+      "title": "Ortopedija",
+      "short": "TPLO operacije, zlomi, displazije",
+      "description": "Ortopedske težave psov in mačk so pogost zdravstveni problem.",
+      "tplo": "Metoda TPLO",
+      "tploDesc": "Metoda TPLO je trenutno priznana kot najbolj učinkovita, saj omogoča hitro rehabilitacijo in odlične pooperativne rezultate. Operiramo tudi vse vrste zlomov kosti, ki so največkrat posledica avtomobilskih nezgod in padcev.",
+      "types": "Vrste ortopedskih težav",
+      "typesDesc": "Ortopedske težave psov in mačk so pogost zdravstveni problem. V grobem jih lahko delimo na podedovane — dedna obolenja (npr. kolčna in komolčna displazija), posledice poškodb ter degenerativne, ki se pojavijo s starostjo.",
+      "hereditary": "Dedna ortopedska obolenja",
+      "hereditaryDesc": "Veterinarji se trudimo, da bi izkoreninili dedna obolenja in zato so za pridobitev vzrejnega dovoljenja pasemskih živali z rodovnikom potrebna rentgenska slikanja.",
+      "signs": "Znaki ortopedskih težav",
+      "signsDesc": "Prvi znaki ortopedskih težav so šepanje, zmanjšana želja po gibanju, živali se ne želijo več igrati oz. se hitreje utrudijo in več počivajo.",
+      "operation": "Operacija po metodi TPLO",
+      "operationDesc": "Ortopedska obolenja zdravimo na več različnih načinov. Kirurški poseg oziroma operacija, je navadno najbolj uspešna metoda. V naši kliniki vseeno skušamo prej izčrpati vse manj invazivne metode, kot so terapija s plazmo, hialuronsko kislino in zdravljenje z zdravili."
+    },
+    "kirurgija": {
+      "title": "Kirurgija",
+      "short": "Mehkotkivne in ortopedske operacije",
+      "description": "Naša klinika ima sodobno opremljene operacijske dvorane in veterinarje z bogatimi izkušnjami na področju kirurgije in kirurških posegov. Izvajamo tako rutinske posege vključno s sterilizacijami in kastracijami do zahtevnih operacij mehkega tkiva in ortopedskimi posegi."
+    },
+    "kardiologija": {
+      "title": "Kardiologija",
+      "short": "Ultrazvočni pregledi srca",
+      "description": "Zgodnja diagnoza in pravočasna terapija ter redno spremljanje živali, so nujni za uspešnost v boju z boleznimi srca pri domačih ljubljenčkih."
+    },
+    "onkologija": {
+      "title": "Onkologija",
+      "short": "Diagnostika in zdravljenje tumorjev",
+      "description": "Kljub zelo slabem slovesu, ki ga imajo rakasta obolenja, je potrebno vedeti, da je rak še vedno najbolje ozdravljiva kronična bolezen.",
+      "tumor": "Tumor pri živali",
+      "tumorDesc": "Kljub zelo slabem slovesu, ki ga imajo rakasta obolenja, je potrebno vedeti, da je rak še vedno najbolje ozdravljiva kronična bolezen.",
+      "causes": "Nastanek raka pri živalih",
+      "causesDesc": "Sam nastanek tumorja povzročijo t.i. onkogeni — spremenjeni geni. Ti vplivajo na celice tako, da nastanejo tumorske celice, ki izzovejo rast tumorja. Vzroki za nastanek onkogenov in tako tumorjev so zelo različni.",
+      "treatment": "Zdravljenje raka pri živalih",
+      "treatmentDesc": "Principi zdravljenja pri živalskih pacientih s tumorji so malce drugačni, kot pri zdravljenju ljudi. Pri malih živalih je vedno primarnega pomena kakovost življenja živali med in po terapiji.",
+      "procedure": "Potek zdravljenja raka pri psih in mačkah",
+      "procedureDesc": "Pacient, ki pride k nam s težavami je najprej klinično pregledan. Pregled vsebuje osnovni pregled življenjskih funkcij, bezgavk, sluznic. V naši kliniki za male živali za diagnostiko uporabljamo ultrazvok in rentgen.",
+      "therapyTypes": "Vrste terapij",
+      "surgicalTherapy": "Kirurška terapija",
+      "surgicalTherapyDesc": "Pri kirurški terapiji ločimo kurativno, paliativno in preventivno terapijo.",
+      "chemotherapy": "Kemoterapija pri živalih",
+      "chemotherapyDesc": "Kemoterapija se lahko uporablja sistemsko ali lokalno — kot primarna ali dodatna terapija v kombinaciji z obsevanjem ali kirurško terapijo.",
+      "radiation": "Obsevanje tumorjev",
+      "radiationDesc": "Obsevanje se lahko uporablja kot primarna terapija za tumorje občutljive na žarke ali kot dodatna terapija."
+    },
+    "dermatologija": {
+      "title": "Dermatologija",
+      "short": "Kožne bolezni in alergije",
+      "description": "Zdravimo vse vrste dermatoloških bolezni kože vaših ljubljenčkov, ki nastanejo zaradi ugrizov, opeklin, tumorjev, infekcij ali parazitov."
+    },
+    "stomatologija": {
+      "title": "Stomatologija",
+      "short": "Zobne bolezni in ustna higiena",
+      "description": "Pri bolečinah, neješčnosti, krvavenju dlesni in izpadanju zob, je nujen obisk veterinarja.",
+      "hygiene": "Pomen ustne higiene",
+      "hygieneDesc": "Vsekakor je ustna higiena najpomembnejša preventiva, s katero lahko preprečimo veliko morebitnih kasnejših zapletov. Navajanje živali na ustrezno prehrano in priboljške, ustrezne igrače ter ustrezna ustna higiena z vsakodnevnim ščetkanjem.",
+      "when": "Kdaj k veterinarju?",
+      "whenDesc": "Ko se pojavijo bolečine, neješčnost, krvavenje dlesni in eventualno tudi izpadanje zob, je skrajni čas za obisk pri veterinarju.",
+      "equipment": "Naše aparature",
+      "equipmentList": [
+        "Rentgenski aparat za vizualizacijo zobnih obolenj",
+        "Analizator krvi za hematološke in biokemijske preiskave",
+        "Visokofrekvenčni ultrazvočni aparat za odstranjevanje zobnih oblog",
+        "Turbinski vrtalnik z vodnim hlajenjem",
+        "Ultravijolična svetilka za polimerizacijo dentalnih kompozitnih materialov"
+      ],
+      "procedures": "Najpogostejši posegi",
+      "proceduresList": [
+        "Diagnosticiranje zobnih obolenj",
+        "Odstranjevanje zobnih oblog",
+        "Poliranje",
+        "Izdiranje ter plombiranje zob",
+        "Reparacija zlomov čeljusti"
+      ]
+    },
+    "ddd": {
+      "title": "Deratizacija, dezinfekcija, dezinsekcija",
+      "short": "Zatiranje škodljivcev",
+      "description": "Deratizacija, dezinsekcija in dezinfekcija so namenjene varovanju zdravja ljudi in hkrati varovanju narave za prihodnje rodove.",
+      "intro": "Del naše dejavnosti je tesno povezan z zagotavljanjem zdravega in varnega okolja za ljudi in živali. Za zatiranje glodavcev, raznega mrčesa in razkuževanje prostorov ter vozil imamo verifikacijo Ministrstva za zdravje (MZ) in Ministrstva za kmetijstvo, gozdarstvo in prehrano (MKGP).",
+      "deratizacija": "Deratizacija",
+      "deratizacijaDesc": "Deratizacija je postopek odpravljanja in preprečevanja prisotnosti podgan, miši in drugih glodavcev v prostorih.",
+      "dezinsekcija": "Dezinsekcija",
+      "dezinsekcijaDesc": "Dezinsekcija je postopek odpravljanja in obvladovanja škodljivih insektov v določenem prostoru.",
+      "dezinfekcija": "Dezinfekcija",
+      "dezinfekcijaDesc": "Dezinfekcija je postopek, ki se izvaja za zmanjšanje ali odstranjevanje mikroorganizmov, kot so bakterije, virusi, glive in kvasovke, s površin, predmetov ali prostorov."
+    }
+  },
+  "whyUs": {
+    "title": "Zakaj izbrati nas?",
+    "since1997": "Delujemo od leta 1997",
+    "since1997Desc": "Več kot 27 let izkušenj v veterinarski medicini",
+    "emergency247": "Dežurna služba 24/7",
+    "emergency247Desc": "Vse dni v letu, za male in velike živali",
+    "coverage": "Široka pokritost",
+    "coverageDesc": "Od Šentilja do Ptuja, od Radelj do Slovenske Bistrice",
+    "team": "Izkušena ekipa",
+    "teamDesc": "Strokovnjaki z bogatimi izkušnjami in specializacijami",
+    "equipment": "Moderna oprema",
+    "equipmentDesc": "Sodobno opremljene operacijske dvorane in diagnostika",
+    "allAnimals": "Vse vrste živali",
+    "allAnimalsDesc": "Kosmatih, golih, luskavih in pernatih prijateljev"
+  },
+  "team": {
+    "title": "Naša ekipa",
+    "subtitle": "Spoznajte naše strokovnjake",
+    "gasper": {
+      "bio": "Diplomiral na Veterinarski fakulteti v Ljubljani. Od leta 2006 zaposlen v MZ Vet d.o.o. Specializiran za onkologijo, ortopedijo in kirurgijo. Od leta 2022 lastnik klinike.",
+      "specializations": "Onkologija, ortopedija, kirurgija"
+    },
+    "carolin": {
+      "bio": "Diplomirala na Veterinarski fakulteti na Dunaju. Od leta 2012 zaposlena v MZ Vet d.o.o. Specializirana za interno medicino.",
+      "specializations": "Interna medicina"
+    },
+    "tomaz": {
+      "bio": "Diplomiral na Veterinarski fakulteti v Ljubljani. Od leta 2022 zaposlen v MZ Vet d.o.o.",
+      "specializations": "Splošna veterinarska medicina"
+    },
+    "ana": {
+      "bio": "Diplomirala na Fakulteti za kmetijstvo in biosistemske vede. Od leta 2021 zaposlena v MZ Vet d.o.o.",
+      "specializations": "Biosistemsko inženirstvo"
+    }
+  },
+  "about": {
+    "title": "O podjetju",
+    "history": "Veterinarsko ambulanto Pesnica sta leta 1997 ustanovila Zvonko Trojner in Marijan Lušicky kot prvo zasebno veterinarsko ambulanto za velike in male živali s koncesijo na širšem mariborskem območju. Ambulanta se je hitro razvijala in rastla, tako smo v letu 2006 izpolnili pogoje Veterinarske zbornice Slovenije za pridobitev naziva Veterinarska klinika. Sledimo trendom razvoja veterinarske medicine, se stalno izpolnjujemo ter stremimo, da vam ponudimo storitve na najvišjem strokovnem nivoju. Leta 2018 je prišlo do zamenjave vodstva in od takrat kliniko vodi Gašper Trojner, ki je v letu 2022 postal tudi njen lastnik."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Kako do nas?",
+    "address": "Naslov",
+    "phone": "Telefon",
+    "hours": "Delovni čas",
+    "weekdays": "Ponedeljek–Petek",
+    "saturday": "Sobota",
+    "sunday": "Nedelja in prazniki",
+    "closed": "Zaprto (dežurna služba)",
+    "location": "Veterinarska klinika Pesnica se nahaja na začetku Pesnice pri Mariboru in je od središča Maribora oddaljena 10 kilometrov ter slaba 2 kilometra od izvoza iz avtoceste Maribor sever.",
+    "getDirections": "Navodila za pot",
+    "sendMessage": "Pošljite sporočilo",
+    "name": "Ime in priimek",
+    "email": "E-pošta",
+    "messageLabel": "Sporočilo",
+    "send": "Pošlji"
+  },
+  "pricing": {
+    "title": "Cenik",
+    "subtitle": "Informativne cene veterinarskih storitev",
+    "disclaimer": "Cene so informativne in se lahko razlikujejo glede na osebne potrebe in zahteve. Za natančnejše informacije o cenah nas kontaktirajte.",
+    "callForPrice": "Pokličite za informacije",
+    "comparison": {
+      "service": "Storitev",
+      "ourClinic": "Naša klinika",
+      "austria": "Steiermark (AT)",
+      "savings": "Prihranek",
+      "consultation": "Prvi pregled",
+      "vaccination": "Letno cepljenje",
+      "neuteringMale": "Kastracija (pes)",
+      "spayingFemale": "Sterilizacija (psica)",
+      "xray": "Rentgen",
+      "bloodPanel": "Krvna slika",
+      "dentalCleaning": "Čiščenje zob",
+      "emergencyConsult": "Nujna konzultacija",
+      "hipSurgery": "Operacija kolka"
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Nasveti in novice iz sveta veterinarske medicine",
+    "readMore": "Preberi več",
+    "comingSoon": "Kmalu bodo na voljo novi članki."
+  },
+  "testimonials": {
+    "title": "Kaj pravijo naše stranke",
+    "subtitle": "Mnenja zadovoljnih lastnikov"
+  },
+  "newsletter": {
+    "title": "Ostanite v stiku",
+    "subtitle": "Prijavite se na naš e-novičnik in prejemajte nasvete za zdravje vaših živali.",
+    "placeholder": "Vnesite vaš e-naslov",
+    "subscribe": "Prijava"
+  },
+  "footer": {
+    "rights": "Vse pravice pridržane.",
+    "privacy": "Pravilnik o zasebnosti",
+    "ourServices": "Naše storitve",
+    "quickLinks": "Hitre povezave",
+    "contactInfo": "Kontaktni podatki",
+    "tagline": "Poskrbimo za vse težave vaših kosmatih, golih, luskavih in pernatih prijateljev."
+  },
+  "crossBorder": {
+    "title": "Kakovostna veterinarska oskrba ob avstrijski meji",
+    "subtitle": "Samo 15 minut od mejnega prehoda Šentilj/Spielfeld"
+  },
+  "tips": {
+    "title": "Nasveti za skrb za živali",
+    "subtitle": "Strokovni nasveti naših veterinarjev za zdravje in dobro počutje vaših ljubljenčkov.",
+    "vaccination": {
+      "title": "Cepljenje — kdaj in zakaj?",
+      "body": "Cepljenje je najpomembnejša preventiva pred nalezljivimi boleznimi. Psi in mačke potrebujejo osnovno cepljenje v prvem letu starosti, nato pa letna obnovitvena cepljenja. Posvetujte se z nami o optimalnem cepilnem programu za vašo žival."
+    },
+    "nutrition": {
+      "title": "Pravilna prehrana",
+      "body": "Kakovostna prehrana je temelj zdravja. Pasja in mačja hrana se razlikuje glede na starost, pasmo, velikost in zdravstveno stanje. Izogibajte se ostankom hrane z mize in vedno zagotovite svežo vodo."
+    },
+    "parasites": {
+      "title": "Zaščita pred paraziti",
+      "body": "Klopi, bolhe in črevesni zajedavci lahko povzročijo resne bolezni. Redna zaščita z antiparazitiki je ključna — še posebej v toplejših mesecih. Priporočamo celoletno zaščito za pse, ki preživijo čas na prostem."
+    },
+    "dental": {
+      "title": "Zobna higiena",
+      "body": "Zobne bolezni so eden najpogostejših problemov pri hišnih živalih. Vsakodnevno ščetkanje, ustrezne igrače za žvečenje in redni veterinarski pregledi pomagajo preprečiti zobni kamen, vnetje dlesni in izgubo zob."
+    },
+    "emergency": {
+      "title": "Kdaj k veterinarju takoj?",
+      "body": "Nenadna apatija, oteženo dihanje, krvavitev, bruhanje ali driska, ki trajata več kot 24 ur, krči ali nezmožnost hoje — vse to zahteva takojšen obisk veterinarja. V dvomu raje pokličite našo dežurno službo."
+    },
+    "neutering": {
+      "title": "Kastracija in sterilizacija",
+      "body": "Kastracija zmanjša tveganje za nekatere rake, vedenjske težave in neželena legla. Optimalen čas za poseg je odvisen od pasme in velikosti živali. Z veseljem vam svetujemo o prednostih in poteku posega."
+    },
+    "cta": {
+      "title": "Imate vprašanje o zdravju vaše živali?",
+      "body": "Naši veterinarji so vam vedno na voljo za posvet in strokovno pomoč.",
+      "book": "Naročite se na posvet",
+      "emergency": "Dežurni veterinar"
+    }
+  },
+  "shop": {
+    "title": "Veterinarska trgovina",
+    "subtitle": "Izbrana hrana, dodatki in pripomočki za zdravje vaših živali — priporočeno s strani naših veterinarjev.",
+    "perks": {
+      "quality": {
+        "title": "Veterinarska kakovost",
+        "desc": "Samo preverjeni izdelki"
+      },
+      "delivery": {
+        "title": "Hitra dostava",
+        "desc": "Prevzem v kliniki ali pošta"
+      },
+      "advice": {
+        "title": "Strokovni nasveti",
+        "desc": "Pomoč pri izbiri"
+      }
+    },
+    "categories": {
+      "title": "Kategorije",
+      "food": "Hrana",
+      "supplements": "Dodatki",
+      "hygiene": "Higiena",
+      "accessories": "Pripomočki",
+      "antiparasitics": "Antiparazitiki",
+      "dental": "Zobna nega"
+    },
+    "featured": {
+      "title": "Priporočeni izdelki",
+      "badge": "Izbor veterinarjev",
+      "sale": "Akcija",
+      "addToCart": "Dodaj v košarico",
+      "royalCanin": {
+        "brand": "Royal Canin",
+        "name": "Veterinary Diet — Gastrointestinal 2kg"
+      },
+      "nexgard": {
+        "brand": "NexGard Spectra",
+        "name": "Zaščita pred paraziti — 3 tablete"
+      },
+      "dentalKit": {
+        "brand": "Virbac",
+        "name": "Komplet za zobno higieno"
+      },
+      "jointSupport": {
+        "brand": "Cosequin",
+        "name": "Dodatek za sklepe — 60 tablet"
+      }
+    },
+    "cta": {
+      "title": "Potrebujete nasvet pri izbiri?",
+      "body": "Naši veterinarji vam bodo z veseljem pomagali izbrati pravi izdelek za vašega ljubljenčka.",
+      "contact": "Kontaktirajte nas"
+    }
+  }
+}
